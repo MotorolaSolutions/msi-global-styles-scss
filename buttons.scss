@@ -121,7 +121,7 @@ $theme-colors: ();
 }
 
 .btn.btn-secondary {
-	// need to raise specifity beacuse of .btn:not(.btn-sorting) styles
+	// need to raise specifity because of .btn:not(.btn-sorting) styles
 
 	@include lightTheme {
 		@include button-variant(transparent, $black-95, $black-40);
