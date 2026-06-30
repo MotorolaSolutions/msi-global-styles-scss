@@ -96,7 +96,7 @@
 	}
 
 	&,
-	// this is needed to overwrite bootstrap dafault border-bottom: 0 on :not(:last-of-type)
+	// this is needed to overwrite bootstrap default border-bottom: 0 on :not(:last-of-type)
 	&:not(:last-of-type) {
 		border-bottom-style: solid;
 		border-bottom-width: 1px;
